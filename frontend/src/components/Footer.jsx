@@ -5,7 +5,7 @@ const Footer = () => {
     <footer>
       <div className="container">
         <div className="banner">
-          <div className="left">RAZA</div>
+          <div className="left">FOODIE</div>
           <div className="right">
             <p>Sangam Vihar, New Delhi</p>
             <p>Open: 05:00 PM - 12:00 AM</p>
